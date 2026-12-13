@@ -1,5 +1,8 @@
-# Мемо-квест
+<p align="center">
+  <img src="MemoQuest.png" alt="MemoQuest Logo" width="200">
+</p>
 
+<h1 align="center">Мемо-квест</h1>
 
 > Небольшой текстовый квест с юмором, где от твоих решений зависит судьба главного героя.
 
